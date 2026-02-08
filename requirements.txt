@@ -1,0 +1,13 @@
+langchain 
+langchain-core
+langchain-community
+pypdf
+pymupdf
+sentence-transformers
+faiss-cpu
+chromadb
+numpy>=1.26
+pydantic>=2
+uvicorn
+fastapi
+pysqlite3-binary
